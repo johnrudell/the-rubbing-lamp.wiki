@@ -1,30 +1,36 @@
 # Component Hierarchy
 ##  Functional Component Hierarchy
 * Root
-** App
-*** NavBar
-*** MainPage
-*** Footer
-<ul>
- <li>Root</li>
- <ul>
-  <li>App</li>
-  <ul>
-   <li>NavBar</li>
-   <li>MainPage</li>
-   <li>Footer</li>
-  </ul>
- </ul>
-</ul>
+  * App
+    * NavBar
+    * MainPage
+    * Footer
 ##  NavBar
-<ul>
- <li>Navbar</li>
- <ul>
-  <li>Components:</li>
-  <ul>
-   <li>SessionButtonsContainer</li>
-   <li>MainPage</li>
-   <li>Footer</li>
-  </ul>
- </ul>
-</ul>
+  * SessionFormContainer + SessionForm
+    * State: session
+##  User
+  * UserProfileContainer + UserProfile
+    * State: session + errors.login
+##  Search
+  * UserSearchIndexContainer + UserSearchIndex
+    * UserSearchIndexItem
+##  Main Page
+  * ProjectIndexContainer + ProjectIndex
+    * ProjectIndexItem
+      * State: project
+##  Show Page
+  * ProjectViewContainer + ProjectView
+    * State: project, backers, money
+##  Create Page
+  * ProjectFormContainer + ProjectForm
+    * State: project, money
+##  Edit Page
+  * ProjectViewContainer + ProjectView
+    * State: project, money
+##  Backing Page
+  * BackingFormContainer + BackingForm
+    * State: project, backers, money
+##  Category
+  * CategoryIndexContainer + CategoryIndex
+    * CategoryIndexItem
+      * State: project
