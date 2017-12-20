@@ -1,21 +1,8 @@
-
 <ul>
  <li>[[MVP list|MVP list]]</li>
- <li></li>
- <li></li>
- <li></li>
-
-
-
+ <li>[[Wireframes|Wireframes]]</li>
+ <li>[[Component Hierarchy|Component Hierarchy]]</li>
+ <li>[[Sample State|Sample State]]</li>
+ <li>[[Routes|Routes]]</li>
+ <li>[[Schema|Schema]]</li>
 </ul>
-
-
-[[Wireframes|Wireframes]]
-
-[[Component Hierarchy|Component Hierarchy]]
-
-[[Sample State|Sample State]]
-
-[[Routes|Routes]]
-
-[[Schema|Schema]]
