@@ -8,8 +8,8 @@
 ##  NavBar
   * SessionFormContainer + SessionForm
     * State: session
-##  User
-  * UserProfileContainer + UserProfile
+##  Session
+  * SessionFormContainer + SessionForm
     * State: session + errors.login
 ##  Search
   * UserSearchIndexContainer + UserSearchIndex
@@ -30,6 +30,9 @@
 ##  Backing Page
   * BackingFormContainer + BackingForm
     * State: project, backers, money
+##  User
+  * UserProfileContainer + UserProfile
+    * State: session
 ##  Category
   * CategoryIndexContainer + CategoryIndex
     * CategoryIndexItem
