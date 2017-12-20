@@ -30,10 +30,10 @@
 ##  Backing Page
   * BackingFormContainer + BackingForm
     * State: project, backers, money
-##  User
-  * UserProfileContainer + UserProfile
-    * State: session
 ##  Category
   * CategoryIndexContainer + CategoryIndex
     * CategoryIndexItem
       * State: project
+##  **Bonus: User**
+  * UserProfileContainer + UserProfile
+    * State: session
