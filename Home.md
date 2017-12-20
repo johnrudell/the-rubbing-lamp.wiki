@@ -1,6 +1,6 @@
-* [[Component Hierarchy|Component Hierarchy]]</li>
-* [[Wireframes|Wireframes]]</li>
-* [[MVP list|MVP list]]</li>
-* [[Sample State|Sample State]]</li>
-* [[Routes|Routes]]</li>
+* [[Component Hierarchy|Component Hierarchy]]
+* [[MVP list|MVP list]]
+* [[Routes|Routes]]
+* [[Sample State|Sample State]]
 * [[Schema|Schema]]</li>
+* [[Wireframes|Wireframes]]
