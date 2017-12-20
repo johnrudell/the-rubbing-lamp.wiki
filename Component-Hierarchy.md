@@ -1,6 +1,5 @@
 # Component Hierarchy
 ##  Functional Component Hierarchy
-***
 <ul>Root
  <li>App</li>
  <ul>
