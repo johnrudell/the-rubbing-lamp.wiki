@@ -8,16 +8,16 @@
 ##  NavBar
   * SessionFormContainer + SessionForm
     * State: session
-##  Session
+##  Session Form
   * SessionFormContainer + SessionForm
     * State: session + errors.login
-##  Search
-  * UserSearchIndexContainer + UserSearchIndex
-    * UserSearchIndexItem
 ##  Main Page
   * ProjectIndexContainer + ProjectIndex
     * ProjectIndexItem
       * State: project
+##  Search
+  * UserSearchIndexContainer + UserSearchIndex
+    * UserSearchIndexItem
 ##  Show Page
   * ProjectViewContainer + ProjectView
     * State: project, backers, money
