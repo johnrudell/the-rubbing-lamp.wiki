@@ -1,6 +1,9 @@
-Projects<br />
-Backing projects & rewards<br />
-Search<br />
-Categories / Discover feature<br />
-Bonus: Likes<br />
-Bonus: Credit card payments
+<ul>
+ <li>Projects</li>
+ <li>Backing projects & rewards</li>
+ <li>Search</li>
+ <li>Categories / Discover feature</li>
+ <li>Bonus: Likes</li>
+ <li>Bonus: Credit card payments</li>
+</ul>
+
