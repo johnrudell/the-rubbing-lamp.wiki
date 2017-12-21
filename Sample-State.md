@@ -25,7 +25,7 @@
       1: {
         id: 1,
         author_id: 1,
-        category: "Arts",
+        category_id: 1,
         project_title: "Dance in Space",
         project_img_url: "space.jpg",
         project_description: "Dancing with zero gravity",
@@ -37,7 +37,7 @@
       2: {
         id: 2,
         author_id: 2,
-        category: "Food",
+        category_id: 2,
         project_title: "Cheesecake Delivery Business",
         project_img_url: "cheesecake.jpg",
         project_description: "No one's ever done this before",
@@ -64,10 +64,20 @@
         pledge_amount: 2000,
         max_num_available: 20
       }
+    },
+    categories: {
+      1: {
+        id: 1,
+        category_name: 'Arts'
+      },
+      2: {
+        id: 2,
+        category_name: 'Food'
+      },
     }
   },
-  ui: { 
-    loading: true/false 
+  ui: {
+    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
@@ -80,5 +90,6 @@
     user_img_url: "user1.jpg"
   }
 }
+
 
 ```
