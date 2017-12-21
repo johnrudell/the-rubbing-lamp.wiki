@@ -17,7 +17,7 @@
 | ------------- |:-------------:| -------:|
 | id     | integer | not null, primary key   |
 | author_id    | integer      |   not null, indexed, foreign key   |
-| category | string      |    not null   |
+| category_id | integer      |    not null, indexed, foreign key   |
 | project_title | string      | not null, indexed, unique    |
 | project_img_url | string      |  not null   |
 | project_description | string      |  not null   |
@@ -33,8 +33,29 @@
 | ------------- |:-------------:| -------:|
 | id     | integer | not null, primary_key   |
 | project_id    | integer      |   not null, indexed, foreign key   |
+| backer_id    | integer      |   not null, indexed, foreign key   |
 | reward_title | string      |    not null   |
 | reward_description | string      |  not null   |
 | pledge_amount | integer      |  not null   |
 | created_at | datetime      |  not null   |
 | updated_at | datetime      |  not null   |
+
+## Categories
+| column name   | data type     | details |
+| ------------- |:-------------:| -------:|
+| id     | integer | not null, primary_key   |
+| category_name    | string      |   not null  |
+
+# Associations
+### User
+* has many projects
+* belongs to project (backer)
+### Projects
+* belongs to user (author)
+* belongs to category
+* has many rewards
+* has many backers
+### Rewards
+* belongs to project
+### Categories
+* has many projects
