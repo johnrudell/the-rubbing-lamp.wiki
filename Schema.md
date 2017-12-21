@@ -17,6 +17,7 @@
 | ------------- |:-------------:| -------:|
 | id     | integer | not null, primary key   |
 | author_id    | integer      |   not null, indexed, foreign key   |
+| backer_id    | integer      |   not null, indexed, foreign key   |
 | category_id | integer      |    not null, indexed, foreign key   |
 | project_title | string      | not null, indexed, unique    |
 | project_img_url | string      |  not null   |
