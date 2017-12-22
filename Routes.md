@@ -1,23 +1,20 @@
 # Frontend Routes
-## Users
 * `/login`
 * `/signup`
-## Projects
-* `/projects`
-* `/projects/new`
-* `/projects/:projectId`
-* `/projects/:projectId/edit`
+* `/root` - homepage, index
+* `/projects/new` - create a project
+* `/projects/:projectId` - project show
+* `/projects/:projectId/edit` - edit a project
 
 # Backend Routes
 ## Users
-* `POST /api/users`
-* `GET /api/users`
+* `POST /api/users` - sign up
 ## Session
-* `POST /api/session`
-* `DELETE /api/session`
+* `POST /api/session` - sign in
+* `DELETE /api/session` - sign out
 ## Projects
-* `POST /api/projects`
-* `PATCH /api/projects/:id`
-* `DELETE /api/projects/:id`
-* `GET /api/projects`
-* `GET /api/projects/:id`
+* `POST /api/projects` - create a project
+* `PATCH /api/projects/:id` - edit a project
+* `DELETE /api/projects/:id` - delete a project
+* `GET /api/projects` - index
+* `GET /api/projects/:id` - show a project
