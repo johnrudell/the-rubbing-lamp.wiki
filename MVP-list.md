@@ -1,5 +1,5 @@
 The Rubbing Lamp, a Kickstarter clone, is a crowdfunding platform that grants users the ability to make a well thought-out project (wish). Other users (genies) can back a project and ultimately grant that wish when it is fully funded.
-1. 
+
 ## 1. New account creation, login, and guest/demo login
 ## 2. A Production ReadME
 ## 3. Hosting on Heroku
