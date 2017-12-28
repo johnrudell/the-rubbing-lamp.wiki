@@ -32,7 +32,8 @@
         funding_goal: 100000,
         deadline: 1/1/2018,
         backers: 2000,
-        money_raised: 20000
+        money_raised: 20000,
+        reward_ids: [1]
       },
       2: {
         id: 2,
@@ -44,7 +45,8 @@
         funding_goal: 45000,
         deadline: 1/1/2018,
         backers: 1,
-        money_raised: 200
+        money_raised: 200,
+        reward_ids: [2]
       }
     },
     rewards: {
@@ -68,26 +70,30 @@
     categories: {
       1: {
         id: 1,
-        category_name: 'Arts'
+        category_name: 'Arts',
+        project_ids: [1]
       },
       2: {
         id: 2,
-        category_name: 'Food'
+        category_name: 'Food',
+        project_ids: [2]
       },
     }
   },
   ui: {
     loading: true/false
   },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    project: ["Please fill out all project details"]
-  },
   session: {
-    id: 1,
-    username: "guest1",
-    email: "guest1@mail.com",
-    user_img_url: "user1.jpg"
+    currentUser: {
+      id: 1,
+      username: "guest1",
+      email: "guest1@mail.com",
+      user_img_url: "user1.jpg"
+    }
+  },
+  errors: {
+    session: [],
+    project: ["Please fill out all project details"]
   }
 }
 
