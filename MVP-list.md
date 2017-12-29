@@ -12,7 +12,7 @@ The Rubbing Lamp, a Kickstarter clone, is a crowdfunding platform that grants us
 * The creator of the projects can set his/her rewards
 * When a reward is clicked, the funding goal will also increment
 ## 6. Search
-* Users will be able to search projects via their titles
+* Users will be able to search projects via their titles and categories
 ## 7. Categories
 * Projects are separated into categories when created
 * The dashboard will have a interactive bar of all categories. When clicked, the index with filter only those category's projects
