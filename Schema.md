@@ -4,7 +4,6 @@
 | column name   | data type     | details |
 | ------------- |:-------------:| -------:|
 | id     | integer | not null, primary key   |
-| backer_id    | integer      |   not null, indexed, foreign key   |
 | username    | string      |   not null, indexed, unique   |
 | email | string      |    not null, indexed, unique   |
 | user_img_url | string      |     |
@@ -40,6 +39,13 @@
 | created_at | datetime      |  not null   |
 | updated_at | datetime      |  not null   |
 
+## Backings
+| column name   | data type     | details |
+| ------------- |:-------------:| -------:|
+| backer_id    | integer      |   not null, indexed, foreign key   |
+| project_id    | integer      |   not null, indexed, foreign key   |
+| amount | integer      |    not null   |
+
 ## Categories
 | column name   | data type     | details |
 | ------------- |:-------------:| -------:|
@@ -48,15 +54,19 @@
 
 # Associations
 ### User
+* has many backings
 * has many projects
-* belongs to project (backer)
+* has many backed projects through backings
 ### Projects
-* belongs to user (author)
+* belongs to user
 * belongs to category
 * has many rewards
-* has many backers
+* has many backings
+* has many backers through backings
 ### Rewards
 * belongs to project
-* has many backers
+### Backings
+* belongs to user
+* belongs to project
 ### Categories
 * has many projects
