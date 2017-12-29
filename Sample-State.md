@@ -85,10 +85,7 @@
   },
   session: {
     currentUser: {
-      id: 1,
-      username: "guest1",
-      email: "guest1@mail.com",
-      user_img_url: "user1.jpg"
+      id: 1
     }
   },
   errors: {
