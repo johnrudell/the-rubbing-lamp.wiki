@@ -6,8 +6,8 @@
     * `MainPage`
     * `Footer`
 ##  NavBar
-  * `SessionFormContainer` + `SessionForm`
-    * State: `session`
+  * `NavBarContainer` + `NavBar`
+    * Links: `/#/login` + `/#/signup`
 ##  Session Form
   * `SessionFormContainer` + `SessionForm`
     * State: `session` + `errors.session`
