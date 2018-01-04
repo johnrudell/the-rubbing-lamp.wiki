@@ -52,6 +52,14 @@
 | id     | integer | not null, primary_key   |
 | category_name    | string      |   not null  |
 
+## **Bonus**
+## Bonus: SubCategories
+| column name   | data type     | details |
+| ------------- |:-------------:| -------:|
+| id     | integer | not null, primary_key   |
+| category_id     | integer | not null, indexed, foreign key   |
+| sub_category_name    | string      |   not null  |
+
 # Associations
 ### User
 * has many backings
@@ -60,6 +68,7 @@
 ### Projects
 * belongs to user
 * belongs to category
+* belongs to subcategory
 * has many rewards
 * has many backings
 * has many backers through backings
@@ -69,4 +78,9 @@
 * belongs to user
 * belongs to project
 ### Categories
+* has many projects
+* has many subcategories
+
+### Bonus: SubCategories
+* belongs to category
 * has many projects
