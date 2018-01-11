@@ -44,6 +44,7 @@
 | ------------- |:-------------:| -------:|
 | backer_id    | integer      |   not null, indexed, foreign key   |
 | project_id    | integer      |   not null, indexed, foreign key   |
+| reward_id    | integer      |   not null, indexed, foreign key   |
 | amount | integer      |    not null   |
 
 ## Categories
